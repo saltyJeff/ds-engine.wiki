@@ -1,0 +1,2 @@
+# About Arbitrary JS execution
+Any JS you write in special properties will be simply put through `eval`. There is a special property `this.player` that will be the player object specified in your `GameInfo` plus any adjustments you make over the course of the game.
