@@ -20,3 +20,9 @@ game_name/
     character1.yml
     character2.yml
 ```
+## Terminology
+This wiki will refer to the `info.yml` file within the root directory as the GameInfo file
+
+The `info.yml` within each scene directory will be called the SceneInfo file
+
+Every `[character name].yml` file within the scene directory will be called CharacterInfo files
